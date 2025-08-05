@@ -1,0 +1,15 @@
+.img_container {
+    width: 50%;
+    position: relative;
+}
+.img_container img {
+    width: 100%;
+}
+.img_container .overlay {
+    position: absolute;
+    bottom: 10px;
+    right: 100px;
+    background-color: rgba(0, 0, 0, 0.336);
+    padding: 20px;
+    z-index: 1000000;
+}

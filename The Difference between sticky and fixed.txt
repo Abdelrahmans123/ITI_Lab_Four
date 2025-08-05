@@ -1,0 +1,3 @@
+position: sticky – The element behaves like a regular element until the user scrolls to a certain point, after which it becomes fixed in place relative to its nearest scrollable ancestor.
+
+position: fixed – The element remains fixed in the same position on the screen, regardless of scrolling. It is positioned relative to the viewport, not its parent.

@@ -1,0 +1,32 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navMenu {
+    margin-top: 10px;
+    background-color: #3a3a3a;
+    position: sticky;
+    top: 0;
+    right: 0;
+    left: 0;
+}
+.navMenu ul li {
+    list-style: none;
+    display: inline-block;
+    padding: 20px;
+}
+.navMenu ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 20px;
+}
+.navMenu ul li:hover {
+    background-color: #4caf50;
+}
+.navMenu ul li.active {
+    background-color: #4caf50;
+}
+.content {
+    height: 2000px;
+}

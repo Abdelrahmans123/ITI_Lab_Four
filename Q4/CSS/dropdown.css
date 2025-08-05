@@ -1,0 +1,27 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.dropdown_container {
+    width: 50%;
+    margin: 20px auto;
+}
+.dropdown {
+    background-color: #262626;
+    border: 5px solid #a70000;
+}
+.dropdown ul li {
+    list-style: none;
+    padding: 20px;
+}
+.dropdown ul li a {
+    text-decoration: none;
+    color: white;
+}
+.dropdown ul li.active {
+    background-color: #a70000;
+}
+.dropdown ul li:hover {
+    background-color: #a70000;
+}

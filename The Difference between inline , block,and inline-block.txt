@@ -1,0 +1,5 @@
+display: inline – Makes elements flow in the same line, ignoring custom width and height settings.
+
+display: block – Makes elements occupy the full available width, forcing the next element to start on a new line.
+
+display: inline-block – Allows elements to appear on the same line (like inline), while still respecting their defined width and height.
